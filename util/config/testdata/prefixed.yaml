@@ -1,0 +1,6 @@
+someApi:
+  url: "http://some-api.com"
+  timeout: 5m
+someOtherApi:
+  url: "http://some-other-api.com"
+  timeout: ten minutes
