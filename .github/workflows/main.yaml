@@ -30,7 +30,7 @@ jobs:
       uses: ./.github/actions/setup-deps
 
     - name: Run Test
-      run: go test ./... -cover
+      run: go test ./... -cover -coverprofile=coverage.out
 
     - name: Copy coverage.out file to temp
       run: cp coverage.out $RUNNER_TEMP
