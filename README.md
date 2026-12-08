@@ -1,7 +1,6 @@
 [![Go 1.26][goversion-badge]][goversion-url]
 [![Build Status][actions-badge]][actions-url]
 [![Go Coverage][gocoverage-badge]][gocoverage-url]
-[![Go Report card][goreportcard-badge]][goreportcard-url]
 
 # pkg
 
@@ -46,7 +45,5 @@ just lint    # golangci-lint run
 [actions-url]: https://github.com/greencoda/pkg/actions/workflows/main.yml
 [goversion-badge]: https://img.shields.io/badge/Go-1.26-%2300ADD8?logo=go
 [goversion-url]: https://golang.org/doc/go1.22
-[goreportcard-badge]: https://goreportcard.com/badge/github.com/greencoda/pkg
-[goreportcard-url]: https://goreportcard.com/report/github.com/greencoda/pkg
 [gocoverage-badge]: https://github.com/greencoda/pkg/wiki/coverage.svg
 [gocoverage-url]: https://raw.githack.com/wiki/greencoda/pkg/coverage.html
